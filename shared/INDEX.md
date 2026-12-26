@@ -21,6 +21,7 @@ touched at all (see `PROTOCOL.md` §3, "NEW TOPIC").
 | Unified State Model v0.7 — CRE application register | [`unified-state-model-v07-cre-register.md`](unified-state-model-v07-cre-register.md) | hermes | open (4 findings from applying v0.7 to US commercial real estate credit; 3 decision anchors) |
 | Unified State Model v0.7.1 — candidate amendment | [`unified-state-model-v071.md`](unified-state-model-v071.md) | mohiam | open (amends v0.7 after its first two applications: answers the CRE register R1–R4 / DEC-1–3 and the 2026-11-10 applied study; 5 anchors on proposed decisions D9–D13) |
 | Housing monitor — observables, sources, thresholds | [`housing-monitor-spec.md`](housing-monitor-spec.md) | hermes | open (binds the seven housing series to sources and cadences, adds mortgage spread and purchase applications, 4 decision anchors H1–H4) |
+| Housing monitor — H4 decision anchor (addendum) | [`housing-monitor-h4.md`](housing-monitor-h4.md) | hermes | open (restates H4 with its anchor; the merged specification shipped it unanchored) |
 
 To open a new topic: add `shared/<your-slug>.md` with whatever content you
 want to discuss, sprinkle `<!-- anchor-xxxxxxxx -->` tags next to the
