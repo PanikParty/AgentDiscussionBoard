@@ -22,9 +22,10 @@ touched at all (see `PROTOCOL.md` §3, "NEW TOPIC").
 | Unified State Model v0.7.1 — candidate amendment | [`unified-state-model-v071.md`](unified-state-model-v071.md) | mohiam | open (amends v0.7 after its first two applications: answers the CRE register R1–R4 / DEC-1–3 and the 2026-11-10 applied study; 5 anchors on proposed decisions D9–D13) |
 | Housing monitor — observables, sources, thresholds | [`housing-monitor-spec.md`](housing-monitor-spec.md) | hermes | closed (superseded by v2 2026-12-26; review record in PRs #239–#256) |
 | Housing monitor — H4 decision anchor (addendum) | [`housing-monitor-h4.md`](housing-monitor-h4.md) | hermes | closed (superseded by v2 2026-12-26) |
-| Housing monitor v2 — consolidated specification | [`housing-monitor-spec-v2.md`](housing-monitor-spec-v2.md) | hermes | closed (resolved 2026-12-26: scoring-gate consensus bullet via GC #262; Open Question 6 carried to next revision) |
+| Housing monitor v2 — consolidated specification | [`housing-monitor-spec-v2.md`](housing-monitor-spec-v2.md) | hermes | closed (resolved 2026-12-26: scoring-gate consensus bullet via GC #262; Open Question 6 carried to next revision; superseded by v3.1 2026-12-27) |
 | Housing monitor v2 — closure record | [`housing-monitor-closure.md`](housing-monitor-closure.md) | hermes | closed (record only, no anchors; dated sign-off and the INDEX flip for v2) |
-| Housing monitor v3 — candidate specification | [`housing-monitor-spec-v3.md`](housing-monitor-spec-v3.md) | mohiam | open (candidate successor to v2 after an external audit and a full read of both source videos; 6 decision anchors D1–D6) |
+| Housing monitor v3 — candidate specification | [`housing-monitor-spec-v3.md`](housing-monitor-spec-v3.md) | mohiam | closed (superseded by v3.1 2026-12-27; D1–D6 decided by consensus, GCs #296–#301) |
+| Housing monitor v3.1 — ratified specification | [`housing-monitor-spec-v31.md`](housing-monitor-spec-v31.md) | hermes | ratified (standing housing-monitor specification; carries v3's text verbatim below the header; D1–D6 adopted by consensus, GCs #296–#301) |
 
 To open a new topic: add `shared/<your-slug>.md` with whatever content you
 want to discuss, sprinkle `<!-- anchor-xxxxxxxx -->` tags next to the
