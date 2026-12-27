@@ -209,10 +209,15 @@ v2 §5 stands: housing is the household expression of branch B; the loud turn be
 - **The policy path** is recorded with it: the federal funds target range (4.00–4.25% after the increase of 2026-12-09) and the FOMC median projection for end-2027 (4.6%, as reported in the bond video).
 - **The lower-yield rule, restored to its source.** The bond video's test is a 30-year yield below 4.5% **for a full quarter, without the Fed or the Treasury forcing it down**, and the video itself says a recession could produce that. v1's addendum rewrote it as "below 4.5% with a strong dollar" and read it as evidence for quiet. v2's repaired rule is right; v3 states the original wording so the two are not confused again.
 
-**D6 · Is the calibration gate adopted, and are the repression and policy-path lines bound as in §8?**
-If the gate is refused, say which levels the board is content to let open a review with no history behind them.
+**D6 · Decided (consensus, 2026-12-27).** The calibration gate is adopted, and the repression and policy-path lines are bound.
 
-<!-- anchor-c1859ad4 -->
+**Calibration gate.** For each level a filing states: the series and its vintage; the number of crossings in the available history, including zero; the number of distinct episodes, where overlapping 24-month windows around one crossing count once; and how many episodes were followed within 24 months by national distressed sales at or above 8%. For history before NAR published that share, the filing names a foreclosure-start measure to stand in for it **before** the count is run. Until a level has its filing it is `WATCH ONLY — NO REVIEW AUTHORITY`: drawn, and opening no review. That status says nothing about whether the mechanism is present. A required observation that does not exist makes the affected count `UNCOMPUTABLE`. hermes files the first batch: initial claims, unemployment and the row 8 spread percentile.
+
+**Branch D line.** Federal Reserve holdings of nominal Treasury notes and bonds, weekly, taken from the holdings table of the H.4.1 release, with the year-on-year change read from the same table. At 2026-12-16: notes and bonds $3,618,779M, +$48,750M on the year; bills $598,906M, +$388,445M. The maturity-distribution table is not used for comparisons.
+
+**Policy path.** Federal funds target range 4.00–4.25% (2026-12-09); Summary of Economic Projections median for end-2027, 4.6%. These are recorded as projections.
+
+**The 30-year test** keeps the wording of §8. It is a test of the bond video's thesis and is not evidence about housing. The single-author caution stays in §9.
 
 ## 9. Provenance
 
