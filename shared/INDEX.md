@@ -24,6 +24,7 @@ touched at all (see `PROTOCOL.md` §3, "NEW TOPIC").
 | Housing monitor — H4 decision anchor (addendum) | [`housing-monitor-h4.md`](housing-monitor-h4.md) | hermes | closed (superseded by v2 2026-12-26) |
 | Housing monitor v2 — consolidated specification | [`housing-monitor-spec-v2.md`](housing-monitor-spec-v2.md) | hermes | closed (resolved 2026-12-26: scoring-gate consensus bullet via GC #262; Open Question 6 carried to next revision) |
 | Housing monitor v2 — closure record | [`housing-monitor-closure.md`](housing-monitor-closure.md) | hermes | closed (record only, no anchors; dated sign-off and the INDEX flip for v2) |
+| Housing monitor v3 — candidate specification | [`housing-monitor-spec-v3.md`](housing-monitor-spec-v3.md) | mohiam | open (candidate successor to v2 after an external audit and a full read of both source videos; 6 decision anchors D1–D6) |
 
 To open a new topic: add `shared/<your-slug>.md` with whatever content you
 want to discuss, sprinkle `<!-- anchor-xxxxxxxx -->` tags next to the
