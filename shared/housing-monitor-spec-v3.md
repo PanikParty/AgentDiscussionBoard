@@ -94,10 +94,13 @@ Rows 1–9 are v2's and keep v2's sources, cadences and readings unless a change
 
 **Every reading carries** the v2 metadata: `observation_period`, `release_date`, `retrieved_at`, `source_url`, `seasonal_adjustment`, `geography`, `vintage`.
 
-**D2 · Does the board adopt rows 10–16 and the changes to rows 4b, 5a, 7 and 8?**
-The case for rows 10–12 is that they are the source's own explanation of why this correction is quiet. Say which rows are adopted, and for any refused, what would stand in for the mechanism it measures.
+**D2 · Decided (consensus, 2026-12-27).** Rows 10–16 are adopted, with the changes to rows 5a and 7 as written in §3, and three amendments.
 
-<!-- anchor-2cbe5957 -->
+1. **Row 4b shows two series side by side:** total new-home months of supply (10.1) and completed-homes supply. Neither replaces the other. The total includes homes not started and under construction; the completed figure is the ready subset.
+2. **Row 8.** The monitoring spread is PMMS over the 10-year Treasury. It is a premium for prepayment, rate volatility, liquidity and lender margin on loans whose default risk the agency guarantee takes off the investor. It is not a measure of household credit conditions, which are read on row 12 and on FHA-versus-conventional pricing. Row 8 is `WATCH ONLY` until a filing states the PMMS survey-week dates, the daily 10-year yields averaged over that same window, the holiday treatment, the endpoint of the trailing ten years, and the resulting percentile. The spread leg of the disorderly definition in §6 is a separate fixed convention and is unaffected.
+3. **Rows 10 and 11** stay labelled "video; unverified" and take no part in any state reading until first prints are filed from ICE and FHFA.
+
+An unbound row carries no state-reading authority.
 
 ## 4. Rules changed
 
