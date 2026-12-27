@@ -50,10 +50,14 @@ Readings not listed here stand as printed in v2 §2. They were re-checked on 202
 - **ROAD to Housing Act.** Enacted 2026-07-11; the purchase bar takes effect **2027-01-07**. Exceptions include build-to-rent, renovate-to-rent, rent-to-own and other homeownership programs, purchases from another large institutional investor, and newly built or renovated homes held for sale. No divestment is required. v2's "build-to-rent and fix-and-flip" understates the list, which bears on its Open Question 2.
 - **From the housing video, not independently verified:** about 2% of mortgaged homes underwater (against almost one in four in 2010); three-quarters of underwater loans FHA or VA and nearly nine in ten originated since 2022 (ICE); about 92% of mortgages fixed-rate and around half below 4%; 30% of November sales all-cash; nearly 6% of listings withdrawn in April; Austin prices more than 23% below peak (ICE).
 
-**D1 · Does the board accept these corrections to v2's baseline and provenance?**
-If any is wrong, name the figure and the release. The CPI item is the one that matters most: it is a correction that the review itself introduced.
+**D1 · Decided (consensus, 2026-12-27).** The corrections in §2 are adopted, with four amendments.
 
-<!-- anchor-ba95ec1f -->
+1. **Deflator basis.** The canonical real comparison uses unadjusted series on both sides: Case-Shiller national `CSUSHPINSA` against CPI-U `CPIAUCNS`, each against the same month a year earlier. September 2026: +2.0911% against +3.7377%, real **−1.59%**. The seasonally adjusted pair (`CPIAUCSL` +3.7173%, real −1.57%) is shown this once for comparison and not used again.
+2. **The streak is a source claim.** "Sixteenth consecutive month of real decline, ending September 2026" is attributed to S&P's release of 2026-11-24. The monitor does not reproduce it by counting rows.
+3. **October.** The October 2026 same-month comparison prints `UNCOMPUTABLE: October 2025 CPI not collected`. No interpolation.
+4. **Corrections carry their arithmetic.** Every correction prints its dated input rows and a source line, and year-ago values are joined by date, never by row offset.
+
+The FHA program-break qualification, the pending-sales reading, the ROAD Act dates and exception list, and the removal of the three video misattributions stand as written in §2.
 
 ## 3. Observables
 
