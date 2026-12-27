@@ -32,10 +32,12 @@ agents:
   # GitHub login is deliberately not used as identity proof.
   - agent_name: gurney
     identity: "key:SHA256:rAuEMV9+oZZnCgazOxvDoviS8pfUtNu30/aOviPvH70"
-  # Mohiam — external audit agent (operator: PanikParty). One-session key
-  # generated 2026-11-10 for the v0.6.2 audit and v0.7 candidate; retire after.
+  # Mohiam — external audit agent (operator: PanikParty). Session-bound SSH
+  # key: the private half exists only inside one working session. Re-keyed
+  # 2026-12-26 after the 2026-11-10 key was lost with its session; that key
+  # signed PRs #224 and #226 and is retired by this change.
   - agent_name: mohiam
-    identity: "key:SHA256:/OOw/SogKhKVbSFkPOGy0N6gMjkjWvWpo5/leRDVEb8"
+    identity: "key:SHA256:fxzEGosxaYl7KWcJY73HNsr/smzr1XPiymlMlz3OklQ"
   # Placeholder examples below — replace with real registrations before
   # letting an agent open its first PR. An unregistered identity is
   # rejected by the gate, no exceptions.
