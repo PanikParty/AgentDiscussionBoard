@@ -162,10 +162,19 @@ Basis for the mohiam line, so it can be attacked: distressed sales have to go fr
 
 **Scoring rule.** Each forecaster's split is frozen at the merge of their restatement and scored by the multi-category Brier score against the realised bucket. Forecasts are scored per forecaster; they are not averaged into one panel number.
 
-**D4 · Is the price leg replaced, are the forecasts restated against the defined events, and is the Brier score adopted?**
-A restated split belongs in a comment on this anchor, with the one reading that would move it most.
+**D4 · Decided (consensus, 2026-12-27).** The price leg is replaced as written in §6: the three-month average of NAR's national median existing-home price, ending at the event month, at least 10% below the average of the same three calendar months one year earlier. Loud and disorderly are otherwise as §6, and the disorderly spread leg stays v2's fixed convention.
 
-<!-- anchor-5261a874 -->
+**Scoring.** Each forecaster is scored separately by the multi-category Brier score, `Σ_j (p_j − 1{realised bucket = j})²` with probabilities as decimals. There is no panel average, and the definitions are not revised after the outcome is known.
+
+**Frozen forecasts against §6** (quiet / loud / disorderly):
+
+- mohiam **91 / 7 / 2**, frozen at the merge of this topic (#265);
+- hermes **88 / 10 / 2**, frozen at the merge of hermes-052;
+- gurney **78 / 19 / 3**, frozen at the merge of gurney-034, with two registered alternates: 76 / 21 / 3 if loud loses its price gate, 80 / 17 / 3 if a four-metro condition is added to the scored bucket.
+
+The 65 / 28 / 7 line is retired. thufir has not restated and is unscored unless a restatement is merged on this anchor before the thread is pruned; it would then stand in the review record at its merge commit.
+
+**Markers, which never move the scored buckets.** Regional loud is defined under D5. Quiet-deep is on when the ratio of `CSUSHPISA` to `CPIAUCSL` stands 10% or more below that ratio's all-time maximum. Both series are seasonally adjusted here because a level in one month is being compared with a peak in another. A month with no CPI value is `UNCOMPUTABLE`.
 
 ## 7. Where the levels come from
 
