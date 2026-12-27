@@ -117,10 +117,12 @@ Continuing claims (already carried with row 3b) are read beside them, because a 
 
 **The conditional chain (v2 §4) gains a gate.** Labour deterioration → new delinquency → **insufficient equity** → forced sale → price confirmation. A delinquent owner with equity sells in the ordinary way and never appears as a distressed sale. Row 10 is that gate, and it is why the chain is read by loan type and vintage, not only in aggregate.
 
-**D3 · Are the labour and FHA rules replaced as above, and is the equity gate added to the chain?**
-If the levels are kept instead, say what the November 2025 unemployment reading and the winter seasonal in the unadjusted FHA series are expected to do to them.
+**D3 · Decided (consensus, 2026-12-27).** The labour and FHA rules of §4 replace v2's levels, and the equity gate is added to the chain, with four amendments.
 
-<!-- anchor-187616f9 -->
+1. **Record for the retired unemployment level, by vintage.** November 2025 first printed at 4.6% (BLS, 2025-12-16), which crossed v2's strict ">4.5%". It has since been revised to 4.5%, which does not. Distressed sales stayed at 2–3% through the following year. Rules in this monitor are evaluated on first-print values, and the vintage is recorded with each reading.
+2. **Windows.** For the unemployment test the reference low is the lowest three-month average among the twelve months **before** the event month. A window that needs a month with no published value is `UNCOMPUTABLE`: no interpolation and no averaging over the months that exist. October 2025 has no household-survey data, so every window containing it is excluded from the reference set, and the exclusion is printed.
+3. **FHA rule.** The seasonally adjusted series rose five months running from November 2025 to March 2026, so the three-rise component alone would have signalled at the March peak. Those months follow the September 2025 program change. **Both** legs of the rule — three consecutive adjusted rises, and above the same month a year earlier — are therefore evaluated only on observation months from October 2026. The component is a lagging confirmation and is recorded as such, not as immune to noise. The unadjusted series stays as a companion.
+4. **Readings at adoption** (hermes-051, gurney-031): three-month average payroll change +47k (September +3k, October +144k, November −6k); three-month average unemployment rate 4.10%. Neither labour test is near firing.
 
 ## 5. Regional layer
 
