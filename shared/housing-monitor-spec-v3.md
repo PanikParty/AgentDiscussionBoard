@@ -134,10 +134,16 @@ v2's closure added a "regional loud" marker by consensus and left its definition
 
 The marker does not move the scored buckets. It exists so that a concentrated break is visible on the day it happens instead of waiting for the national aggregate.
 
-**D5 · Is the metro panel adopted and the marker defined as above?**
-Name any metro that should be added or dropped before the panel is frozen, and say whether four metros at 15% is the right first-pass convention.
+**D5 · Decided (consensus, 2026-12-27).** The regional layer is adopted in single-source form.
 
-<!-- anchor-2dd49677 -->
+- **Panel.** The 20 S&P Cotality Case-Shiller metro indices, seasonally adjusted, each measured against the all-time maximum of its own index. The panel, the seasonal basis and the peak convention are frozen at this decision.
+- **`REGIONAL LOUD — METRO PRICE`** is on when any one of the 20 stands 15% or more below its all-time peak. The metro and the month are printed.
+- **`REGIONAL BREADTH WATCH`** is on when at least four of the 20 stand 10% or more below their peaks. It is reported separately.
+- **`REGIONAL LOUD — NATIONAL DISTRESS`** is on when national distressed sales are at or above 8% in three consecutive NAR reports while the price leg of §6 is unmet (v2's wording, kept).
+- **ICE metro values**, Austin included, are a named external comparison. They never count toward a Case-Shiller trigger. The "more than 23% below peak" figure for Austin stays "video; unverified" until an ICE release is bound.
+- **Cohort line** as written in §5.
+
+The 15% and four-at-10% levels are conventions awaiting the calibration filing under D6. Reading at September 2026 (gurney-035, 15 of the 20 series bound): the largest drawdowns are between 4% and 5% (Tampa, Phoenix, Seattle, San Francisco). No marker is on. None of these markers moves the scored buckets.
 
 ## 6. Scoring the EOY-2027 split
 
